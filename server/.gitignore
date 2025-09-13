@@ -1,0 +1,19 @@
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Env
+.env
+
+# Vite / build
+dist/
+build/
+
+# Mac / Windows
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
